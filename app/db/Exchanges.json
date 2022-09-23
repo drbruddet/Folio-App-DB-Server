@@ -1,0 +1,12 @@
+[
+	{ "coingecko_id": "binance", "color": "yellow", "isAvailable": "true", "type": "cefi" },
+	{ "coingecko_id": "binance_us", "color": "yellow", "isAvailable": "true", "type": "cefi" },
+	{ "coingecko_id": "huobi", "color": "green", "isAvailable": "true", "type": "cefi" },
+	{ "coingecko_id": "gdax", "color": "blue", "isAvailable": "true", "type": "cefi" },
+	{ "coingecko_id": "kucoin", "color": "blue", "isAvailable": "false", "type": "cefi" },
+	{ "coingecko_id": "kraken", "color": "purple", "isAvailable": "false", "type": "cefi" },
+	{ "coingecko_id": "bitfinex", "color": "green", "isAvailable": "false", "type": "cefi" },
+	{ "coingecko_id": "crypto_com", "color": "blue", "isAvailable": "false", "type": "cefi" },
+	{ "coingecko_id": "bitstamp", "color": "green", "isAvailable": "false", "type": "cefi" },
+	{ "coingecko_id": "osmosis", "color": "purple", "isAvailable": "true", "type": "defi", "assetType": ["ibc"]}
+]
